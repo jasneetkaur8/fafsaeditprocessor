@@ -56,7 +56,7 @@ public class RuleEngine {
     private final ExecutorService pool;
 
     /**
-     * @param parallelMinRules run rules in parallel when a rule set has at least this many; 0 never
+     * @param parallelMinRules run rules in parallel when a rule set has at least 50; 0 never
      * @param parallelThreads  size of the rule pool; 0 means one thread per CPU core
      */
     public RuleEngine(Clock clock, MeterRegistry registry,
